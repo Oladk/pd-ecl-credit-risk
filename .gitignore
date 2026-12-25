@@ -4,3 +4,11 @@ __pycache__/
 *.pkl
 *.joblib
 .env
+!tables/*.csv
+!data/sources.csv
+data/01_brut/
+data/02_propre/
+scripts/support/node_modules/
+scripts/support/contenu_support.json
+.venv/
+~$*

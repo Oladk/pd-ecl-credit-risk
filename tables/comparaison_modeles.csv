@@ -1,0 +1,12 @@
+modele,gini,cible
+grille,0.20838131517415515,perte en 120 mois
+grille sans le montant,0.19540097988192862,perte en 120 mois
+grille + emplois (écartée),0.21215672070389902,perte en 120 mois
+taux d'intérêt seul,0.2311223111695062,perte en 120 mois
+grille + taux d'intérêt,0.254955341699562,perte en 120 mois
+"modèle complexe, mêmes données",0.22446800622036867,perte en 120 mois
+modèle complexe + programme américain,0.2315075834436584,perte en 120 mois
+modèle complexe + durée (interdit),0.9052713756801432,perte en 120 mois
+grille construite sur 60 mois,0.31568326799283675,perte en 60 mois
+taux d'intérêt seul,0.2850890768436506,perte en 60 mois
+grille construite sur 60 mois,0.21147478064102798,perte en 120 mois
